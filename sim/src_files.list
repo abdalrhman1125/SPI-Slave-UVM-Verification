@@ -1,0 +1,17 @@
+../uvm_tb/if.sv
+../rtl/SPI_slave.sv
+../rtl/SPI_GOLDEN.v
+../uvm_tb/sva.sv
+../uvm_tb/config.sv
+../uvm_tb/seq_item.sv
+../uvm_tb/rst_seq.sv
+../uvm_tb/main_seq.sv
+../uvm_tb/sqr.sv
+../uvm_tb/driv.sv
+../uvm_tb/monitor.sv
+../uvm_tb/agent.sv
+../uvm_tb/sb.sv
+../uvm_tb/coverage.sv
+../uvm_tb/env.sv
+../uvm_tb/test.sv
+../uvm_tb/topmodule.sv
